@@ -1,26 +1,23 @@
-https://www.youtube.com/@KardioKruk/videos
-https://www.youtube.com/@underground_safari/videos
-
-https://www.youtube.com/@DvokolisniHroniky/videos
-
-https://www.youtube.com/@LESNUE/videos
-
-https://www.youtube.com/@hushchi/videos
-https://www.youtube.com/@Taras_Lawyer/videos
-https://www.youtube.com/@ptuxermann/videos
-https://www.youtube.com/@petya_english/videos
-https://www.youtube.com/@adekvate/videos
-https://www.youtube.com/@TAEZNIY
-https://www.youtube.com/@barin_vision
-https://www.youtube.com/@АУКЦИОНКОНТЕЙНЕРОВ/videos
-https://www.youtube.com/@Rush_elagin/videos
-https://www.youtube.com/@porterlv/videos
-https://www.youtube.com/@uzolimanko/videos
-https://www.youtube.com/@SynerMuscle
-https://www.youtube.com/@lastlegal/videos
-https://www.youtube.com/@Borzhavia
-https://www.youtube.com/@naiznankutv/videos
-https://www.youtube.com/@garageVmiami/videos
-https://www.youtube.com/@OreliReshka/videos
-https://www.youtube.com/@LiubovPrudeus/videos
-https://www.youtube.com/@kepivova/videos
+- https://www.youtube.com/@KardioKruk/videos
+- https://www.youtube.com/@underground_safari/videos
+- https://www.youtube.com/@DvokolisniHroniky/videos
+- https://www.youtube.com/@LESNUE/videos
+- https://www.youtube.com/@hushchi/videos
+- https://www.youtube.com/@Taras_Lawyer/videos
+- https://www.youtube.com/@ptuxermann/videos
+- https://www.youtube.com/@petya_english/videos
+- https://www.youtube.com/@adekvate/videos
+- https://www.youtube.com/@TAEZNIY
+- https://www.youtube.com/@barin_vision
+- https://www.youtube.com/@АУКЦИОНКОНТЕЙНЕРОВ/videos
+- https://www.youtube.com/@Rush_elagin/videos
+- https://www.youtube.com/@porterlv/videos
+- https://www.youtube.com/@uzolimanko/videos
+- https://www.youtube.com/@SynerMuscle
+- https://www.youtube.com/@lastlegal/videos
+- https://www.youtube.com/@Borzhavia
+- https://www.youtube.com/@naiznankutv/videos
+- https://www.youtube.com/@garageVmiami/videos
+- https://www.youtube.com/@OreliReshka/videos
+- https://www.youtube.com/@LiubovPrudeus/videos
+- https://www.youtube.com/@kepivova/videos
