@@ -28,8 +28,8 @@
 - https://www.youtube.com/@ukryoutubeproject/videos
 - https://www.youtube.com/@maxshelest/videos
 - https://www.youtube.com/@HamsterTime/videos
-
-
+- https://www.youtube.com/@theACentauri/videos
+- https://www.youtube.com/@garageVmiami/videos
 
 
 
