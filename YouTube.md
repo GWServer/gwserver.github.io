@@ -1,6 +1,8 @@
+- https://www.youtube.com/@OdnoyPravoy/videos
 - https://www.youtube.com/@AlexGyverShow/videos
 - https://www.youtube.com/@SVITNAVYVORIT/videos
 - https://www.youtube.com/@KardioKruk/videos
+- https://www.youtube.com/@MbsElectronics/videos
 - https://www.youtube.com/@underground_safari/videos
 - https://www.youtube.com/@DvokolisniHroniky/videos
 - https://www.youtube.com/@LESNUE/videos
