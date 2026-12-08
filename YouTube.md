@@ -25,7 +25,9 @@
 - https://www.youtube.com/@E-Drone/videos
 - https://www.youtube.com/@proshorts101/shorts
 - https://www.youtube.com/@stefannikolov78/videos
-
+- https://www.youtube.com/@ukryoutubeproject/videos
+- https://www.youtube.com/@maxshelest/videos
+- https://www.youtube.com/@HamsterTime/videos
 
 
 
