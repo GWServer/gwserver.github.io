@@ -22,8 +22,9 @@
 - https://www.youtube.com/@LiubovPrudeus/videos
 - https://www.youtube.com/@kepivova/videos
 - https://www.youtube.com/@golosameriki/videos
-
-
+- https://www.youtube.com/@E-Drone/videos
+- https://www.youtube.com/@proshorts101/shorts
+- https://www.youtube.com/@stefannikolov78/videos
 
 
 
